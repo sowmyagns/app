@@ -94,7 +94,7 @@ export default function Team() {
         >
           <img 
             src="/images/team_photo.jpg" 
-            alt="GNM Team" 
+            alt="GNS Team" 
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />

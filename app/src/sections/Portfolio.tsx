@@ -119,16 +119,32 @@ export default function Portfolio() {
           </h2>
 
           {/* Body */}
-          <p className="text-slate-text text-base md:text-lg leading-relaxed mb-6">
+          <p className="text-slate-text text-base md:text-lg leading-relaxed mb-10">
             From fintech workflows to healthtech compliance, we ship systems that stay reliable at scale.
           </p>
 
+          {/* Thumbnail Strip */}
+          <div className="grid grid-cols-3 gap-3 mb-10">
+            {thumbnails.map((thumb, index) => (
+              <div 
+                key={index}
+                className="h-[10rem] overflow-hidden rounded-3xl border border-slate-text/10 bg-slate-900 shadow-xl"
+              >
+                <img 
+                  src={thumb} 
+                  alt={`Project thumbnail ${index + 1}`}
+                  className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                />
+              </div>
+            ))}
+          </div>
+
           {/* Project Title */}
-          <div className="mb-4">
-            <h3 className="font-heading text-xl font-semibold text-cyan">
+          <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6 shadow-xl shadow-black/20">
+            <h3 className="font-heading text-2xl font-semibold text-cyan mb-3">
               Nova Payment Gateway
             </h3>
-            <div className="flex items-center gap-3 mt-2 text-sm text-slate-text">
+            <div className="flex flex-wrap items-center gap-3 text-sm text-slate-text">
               <span>Fintech</span>
               <span className="w-1 h-1 rounded-full bg-slate-text/50" />
               <span>API-First</span>
@@ -136,26 +152,6 @@ export default function Portfolio() {
               <span>2024</span>
             </div>
           </div>
-
-        </div>
-
-        {/* Thumbnail Strip */}
-        <div 
-          ref={thumbsRef}
-          className="absolute left-[56vw] top-[68vh] flex gap-3"
-        >
-          {thumbnails.map((thumb, index) => (
-            <div 
-              key={index}
-              className="w-[8vw] h-[8vw] max-w-[100px] max-h-[100px] rounded-lg overflow-hidden border border-slate-text/20 hover:border-cyan/40 transition-colors cursor-pointer"
-            >
-              <img 
-                src={thumb} 
-                alt={`Project thumbnail ${index + 1}`}
-                className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
-              />
-            </div>
-          ))}
         </div>
       </div>
     </section>

@@ -7,7 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const testimonials = [
   {
-    quote: "GNM turned our legacy stack into a modern platform—on time and under budget.",
+    quote: "GNS turned our legacy stack into a modern platform—on time and under budget.",
     author: "CTO, Finova",
   },
   {

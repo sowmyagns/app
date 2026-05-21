@@ -151,7 +151,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-slate-text/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-slate-text text-sm">
-            © {new Date().getFullYear()} GNM Software Pvt Ltd. All rights reserved.
+            © {new Date().getFullYear()} GNS Software Pvt Ltd. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-slate-text hover:text-cyan text-sm transition-colors">

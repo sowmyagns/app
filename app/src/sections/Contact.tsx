@@ -101,7 +101,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <span className="text-slate-text text-sm block">Email</span>
-                  <span className="text-white">hello@gnmsoftware.com</span>
+                  <span className="text-white">hello@gnssoftware.com</span>
                 </div>
               </div>
               

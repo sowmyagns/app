@@ -288,7 +288,7 @@ export default function About() {
           >
             <img
               src="/images/about_office.jpg"
-              alt="GNM Office"
+              alt="GNS Office"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />

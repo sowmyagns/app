@@ -30,7 +30,7 @@ const getBotResponse = (message: string) => {
   }
 
   if (/contact|call|phone|email|reach/.test(text)) {
-    return 'You can contact us at +91 9059186584 or hello@gnmsoftware.com. I can also connect you with a specialist directly through this chat.';
+    return 'You can contact us at +91 9059186584 or hello@gnssoftware.com. I can also connect you with a specialist directly through this chat.';
   }
 
   if (/support|help|issue|problem/.test(text)) {
